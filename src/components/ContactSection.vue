@@ -52,7 +52,12 @@
       </div>
       
       <div class="contact-form-wrapper">
-        <form class="contact-form card cyber-corner" @submit.prevent="handleSubmit">
+        <form 
+          class="contact-form card cyber-corner" 
+          @submit.prevent="handleSubmit"
+          aria-labelledby="contact-form-title"
+        >
+          <h3 id="contact-form-title" class="visually-hidden">Contact Form</h3>
           <div class="form-group">
             <label for="name">Name</label>
             <input 
@@ -61,6 +66,7 @@
               v-model="form.name"
               placeholder="Enter your name"
               required
+              aria-required="true"
             />
           </div>
           
@@ -72,6 +78,7 @@
               v-model="form.email"
               placeholder="Enter your email"
               required
+              aria-required="true"
             />
           </div>
           
@@ -93,6 +100,7 @@
               placeholder="Your message here..."
               rows="5"
               required
+              aria-required="true"
             ></textarea>
           </div>
           
@@ -378,5 +386,17 @@ const handleSubmit = () => {
   .contact-form {
     padding: 25px;
   }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 </style>

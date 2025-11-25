@@ -198,6 +198,12 @@ const techStack = [
   animation: marquee 30s linear infinite;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .marquee-content {
+    animation: none;
+  }
+}
+
 .tech-item {
   font-family: 'Orbitron', sans-serif;
   font-size: 0.9rem;

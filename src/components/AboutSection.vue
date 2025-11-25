@@ -5,14 +5,14 @@
     <div class="about-container">
       <div class="about-image">
         <div class="image-frame cyber-corner">
-          <div class="image-placeholder">
-            <span class="avatar-icon">👤</span>
+          <div class="image-placeholder" role="img" aria-label="Profile photo placeholder - add your photo here">
+            <span class="avatar-icon" aria-hidden="true">👤</span>
             <span class="avatar-text">YOUR PHOTO</span>
           </div>
-          <div class="image-glitch"></div>
+          <div class="image-glitch" aria-hidden="true"></div>
         </div>
         <div class="status-indicator">
-          <span class="status-dot"></span>
+          <span class="status-dot" aria-hidden="true"></span>
           <span>Available for hire</span>
         </div>
       </div>

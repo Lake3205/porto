@@ -7,13 +7,20 @@
         <span class="logo-text">&gt;</span>
       </div>
       
-      <button class="mobile-toggle" @click="toggleMenu" :class="{ 'active': isMenuOpen }">
+      <button 
+        class="mobile-toggle" 
+        @click="toggleMenu" 
+        :class="{ 'active': isMenuOpen }"
+        :aria-expanded="isMenuOpen"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu"
+      >
         <span></span>
         <span></span>
         <span></span>
       </button>
       
-      <ul class="nav-links" :class="{ 'nav-open': isMenuOpen }">
+      <ul id="nav-menu" class="nav-links" :class="{ 'nav-open': isMenuOpen }">
         <li v-for="link in navLinks" :key="link.href">
           <a :href="link.href" @click="closeMenu">{{ link.text }}</a>
         </li>
